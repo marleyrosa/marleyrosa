@@ -52,6 +52,26 @@
 
 `Agentes de IA` · `MCP` · `RAG` · `Fine-tuning` · `LLMs` · `GitHub Copilot` · `Claude` · `Gemini`
 
+<br />
+
+**Data Engineering**
+
+![SQL](https://img.shields.io/badge/SQL-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![PySpark](https://img.shields.io/badge/PySpark-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![Databricks](https://img.shields.io/badge/Databricks-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![Snowflake](https://img.shields.io/badge/Snowflake-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![dbt](https://img.shields.io/badge/dbt-2DD4BF?style=for-the-badge&labelColor=0D1117)
+
+<br />
+
+**AI Engineering**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![RAG](https://img.shields.io/badge/RAG-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![LangChain](https://img.shields.io/badge/LangChain-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![LangGraph](https://img.shields.io/badge/LangGraph-2DD4BF?style=for-the-badge&labelColor=0D1117)
+![FastAPI](https://img.shields.io/badge/FastAPI-2DD4BF?style=for-the-badge&labelColor=0D1117)
+
 </div>
 
 ---
